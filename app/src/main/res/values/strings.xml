@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tap Wake</string>
+    <string name="accessibility_service_description">Allows TapWake to lock/turn off the screen when a double-tap gesture is detected while the screen is on.</string>
+</resources>

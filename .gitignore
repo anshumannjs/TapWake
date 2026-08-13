@@ -1,0 +1,44 @@
+# Gradle build artifacts and caches
+.gradle/
+build/
+
+# Kotlin 2.0+ specific compiler data (if using Kotlin)
+.kotlin/
+
+# Avoid ignoring Gradle wrapper files (crucial for portable builds)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Gradle user-specific configurations 
+gradle-app.setting
+.gradletasknamecache
+
+# Local environment configuration (contains sensitive/machine-specific paths)
+local.properties
+
+# Log files
+*.log
+
+# IDE-specific files (IntelliJ IDEA)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# IDE-specific files (Eclipse)
+.classpath
+.project
+.settings/
+bin/
+
+# Android package files
+*.apk
+*.ap_
+*.aab
+
+# Android App Bundle outputs
+**/build/outputs/apk/
+**/build/outputs/bundle/
+# Ignores the build directory in the root and ALL submodules (like app/build/)
+build/
+**/build/
